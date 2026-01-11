@@ -1,0 +1,22 @@
+{
+  "header": {
+    "language": "Ngôn ngữ",
+    "home": "Trang chủ",
+    "doctor": "Bác sĩ",
+    "service": "Dịch vụ",
+    "booking": "Đặt lịch",
+    "specialist": "Chuyên khoa",
+    "hospital": "Cơ sở y tế",
+    "package": "Gói khám",
+    "sub-text-specialist": "Tìm chuyên khoa phù hợp",
+    "sub-text-hospital": "Chọn bệnh viện phòng khám",
+    "sub-text-doctor": "Chọn bác sĩ giỏi",
+    "sub-text-package": "Khám sức khỏe tổng quát"
+  },
+  "functional-button": {
+    "register": "Đăng ký",
+    "login": "Đăng nhập",
+    "logout": "Đăng xuất",
+    "change-info": "Thay đổi thông tin"
+  }
+}

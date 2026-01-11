@@ -1,0 +1,21 @@
+{
+  "header": {
+    "home": "Home",
+    "doctor": "Doctors",
+    "service": "Services",
+    "booking": "Book Appointment",
+    "specialist": "Specialists",
+    "hospital": "Medical Facilities",
+    "package": "Health Packages",
+    "sub-text-specialist": "Find the right specialty",
+    "sub-text-hospital": "Choose a hospital or clinic",
+    "sub-text-doctor": "Choose an excellent doctor",
+    "sub-text-package": "General health checkup"
+  },
+  "functional-button": {
+    "register": "Register",
+    "login": "Login",
+    "logout": "Logout",
+    "change-info": "Change Information"
+  }
+}
