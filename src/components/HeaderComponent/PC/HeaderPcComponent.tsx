@@ -5,12 +5,12 @@ import { useState } from "react";
 // import { languageOptions } from "../../../language/i18n/languageOptions";
 // import { GlobalOutlined } from "@ant-design/icons";
 import { useTranslation } from "react-i18next";
+import { useNavigate } from "react-router-dom";
 
 const HeaderPcComponent = () => {
   const { Header } = Layout;
-  //   const { useBreakpoint } = Grid;
   const { t } = useTranslation();
-
+  const navigate = useNavigate();
   const menuitems = [
     {
       key: "specialists",
@@ -57,10 +57,10 @@ const HeaderPcComponent = () => {
   const Buttons = () => {
     return (
       <div className="button_container">
-        <button className="btn btn-signin">
+        <button className="btn btn-signin" onClick={() => navigatePages("/login")}>
           {t("functional-button.login")}
         </button>
-        <button className="btn btn-register">
+        <button className="btn btn-register" onClick={() => navigatePages("/register")}>
           {t("functional-button.register")}
         </button>
       </div>
@@ -74,7 +74,9 @@ const HeaderPcComponent = () => {
     console.log("click ", e);
     setCurrentIndexDropdown(e);
   };
-
+  const navigatePages = (path: string) => {
+    navigate(path);
+  };
   return (
     <Header className="header-pc-component">
       <Row className="content" align="middle" justify="space-between">

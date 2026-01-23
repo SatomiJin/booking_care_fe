@@ -1,13 +1,13 @@
-import DefaultLayout from "./layout/DefaultLayout"
-import HomePage from "./page/Homepage"
+import { BrowserRouter } from "react-router-dom"
+import AppRoutes from "./routes"
 
 function App() {
 
   return (
     <>
-      <DefaultLayout >
-        <HomePage />
-      </DefaultLayout>
+      <BrowserRouter>
+        <AppRoutes />
+      </BrowserRouter>
     </>
   )
 }

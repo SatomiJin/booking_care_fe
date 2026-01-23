@@ -10,7 +10,9 @@
     "sub-text-specialist": "Find the right specialty",
     "sub-text-hospital": "Choose a hospital or clinic",
     "sub-text-doctor": "Choose an excellent doctor",
-    "sub-text-package": "General health checkup"
+    "sub-text-package": "General health checkup",
+    "contact": "Contact",
+    "self": "My seft"
   },
   "functional-button": {
     "register": "Register",

@@ -1,5 +1,5 @@
 const HomePage = () => {
-  return <div>Homepage</div>;
+  return <div onClick={() => alert("Hello")}>Homepage</div>;
 }
 
 export default HomePage;

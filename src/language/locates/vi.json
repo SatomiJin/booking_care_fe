@@ -11,7 +11,9 @@
     "sub-text-specialist": "Tìm chuyên khoa phù hợp",
     "sub-text-hospital": "Chọn bệnh viện phòng khám",
     "sub-text-doctor": "Chọn bác sĩ giỏi",
-    "sub-text-package": "Khám sức khỏe tổng quát"
+    "sub-text-package": "Khám sức khỏe tổng quát",
+    "contact": "Liên hệ",
+    "self": "Cá nhân"
   },
   "functional-button": {
     "register": "Đăng ký",
