@@ -14,10 +14,16 @@
     "contact": "Contact",
     "self": "My seft"
   },
-  "functional-button": {
+  "login": {
     "register": "Register",
     "login": "Login",
     "logout": "Logout",
-    "change-info": "Change Information"
+    "change-info": "Change Information",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Remember",
+    "login-button": "Login",
+    "typing-password": "Enter password...",
+    "typing-email": "Enter email..."
   }
 }

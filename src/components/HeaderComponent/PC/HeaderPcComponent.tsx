@@ -58,10 +58,10 @@ const HeaderPcComponent = () => {
     return (
       <div className="button_container">
         <button className="btn btn-signin" onClick={() => navigatePages("/login")}>
-          {t("functional-button.login")}
+          {t("login.login")}
         </button>
         <button className="btn btn-register" onClick={() => navigatePages("/register")}>
-          {t("functional-button.register")}
+          {t("login.register")}
         </button>
       </div>
     );

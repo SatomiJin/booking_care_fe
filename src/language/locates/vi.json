@@ -15,10 +15,16 @@
     "contact": "Liên hệ",
     "self": "Cá nhân"
   },
-  "functional-button": {
+  "login": {
     "register": "Đăng ký",
     "login": "Đăng nhập",
     "logout": "Đăng xuất",
-    "change-info": "Thay đổi thông tin"
+    "change-info": "Thay đổi thông tin",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "remember": "Ghi nhớ",
+    "login-button": "Đăng nhập",
+    "typing-password": "Nhập mật khẩu...",
+    "typing-email": "Nhập email..."
   }
 }
